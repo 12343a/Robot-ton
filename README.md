@@ -126,3 +126,6 @@ $ curl http://<host>:8080/api/cart/metrics
 $ curl http://<host>:8080/api/payment/metrics
 ```
 
+ssh -i "C:\Users\91738\Downloads\Robot-ton1.ppk" ec2-user@65.1.100.118
+
+"C:\Users\91738\Downloads\Robot-ton1.ppk"
